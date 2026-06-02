@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Dhafarel Hariyanto
+NIU : 522772
+Sesi : 1
+Secret String : 584ee63853e3d137c38f2b64055742e04aca28b39d10025fc7f47aa46b803db120260602092419
 
 ## Checklist Responsi
 
