@@ -20,6 +20,7 @@ def main():
         print("Error: Unsupported NIU")
     else:
         # Get the input from --niu parameter
+        # input_value = args.niu
         input_value = args.niu
 
         # Convert the input to a string representation

@@ -1,8 +1,8 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
+Nama : Nicholas Shane Pangihutan Siahaan    
+NIU : 23/520590/TK/57399
+Sesi : 1
 Secret String : [SECRET_STRING]
 
 ## Checklist Responsi
