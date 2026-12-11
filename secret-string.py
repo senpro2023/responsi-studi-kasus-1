@@ -7,6 +7,8 @@ def generate_secret_string(input_string):
     hashed_string = hashlib.sha256(input_string.encode()).hexdigest()
     return hashed_string
 
+niu="544718"
+
 def main():
     # Parse the command line arguments
     parser = argparse.ArgumentParser()
